@@ -3,7 +3,7 @@ name=Schutzzonen-Check
 qgisMinimumVersion=3.28
 qgisMaximumVersion=4.99
 description=Lists network objects (lines/points) inside protection or other zones with length and count per zone | Listet Netzobjekte (Linien/Punkte) in Schutz- oder anderen Zonen mit Länge und Anzahl je Zone
-version=1.0.0
+version=1.0.1
 author=Konstantinos Chantzis
 email=costashantzis@gmail.com
 about=English: Checks which pipes/cables and points of a utility network (water, gas, district heating, power) lie inside protection zones or other polygon zones (e.g. water protection areas, nature reserves, railway protection strips). Choose a zone layer with a zone name field and a line and/or point layer. Lines are clipped at the zone boundary; the plugin calculates the length inside each zone and the share of the total length and counts the points per zone. Results as styled layers, table with zoom and export to GeoPackage, Excel or CSV. Pure Python geometry, no extra libraries needed. | Deutsch: Prüft, welche Leitungen und Punkte eines Versorgungsnetzes (Wasser, Gas, Fernwärme, Strom) in Schutzzonen oder anderen Polygon-Zonen liegen (z. B. Wasserschutzgebiete, Naturschutzgebiete, Bahn-Schutzstreifen). Zonen-Layer mit Feld für den Zonennamen sowie Linien- und/oder Punkt-Layer wählen. Linien werden an der Zonengrenze geschnitten; das Plugin berechnet die Länge in jeder Zone und den Anteil an der Gesamtlänge und zählt die Punkte je Zone. Ergebnis als dargestellte Layer, Tabelle mit Zoom und Export nach GeoPackage, Excel oder CSV. Geometrie in reinem Python, keine zusätzlichen Bibliotheken nötig.
@@ -16,3 +16,5 @@ icon=icon.png
 experimental=False
 deprecated=False
 hasProcessingProvider=no
+changelog=1.0.1 Code style (flake8) / Code-Stil (flake8)
+    1.0.0 First version / Erste Version

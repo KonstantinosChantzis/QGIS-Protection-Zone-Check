@@ -306,8 +306,10 @@ def check_zones(zones, lines=None, points=None):
         "n_points": len(stats[name]["points"]),
     } for name in order]
 
-    outside_lines = [l.get("obj_id") for l in lines if l.get("fid") not in hit_lines]
-    outside_points = [p.get("obj_id") for p in points if p.get("fid") not in hit_points]
+    outside_lines = [ln.get("obj_id") for ln in lines
+                     if ln.get("fid") not in hit_lines]
+    outside_points = [pt.get("obj_id") for pt in points
+                      if pt.get("fid") not in hit_points]
 
     return {
         "details": details,

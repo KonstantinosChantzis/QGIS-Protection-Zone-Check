@@ -230,7 +230,8 @@ class SchutzzonenCheckPlugin:
     # ------------------------------------------------------------------
     def _build_layers(self):
         project = QgsProject.instance()
-        for layer_id in [l.id() for l in self.layers.values() if l is not None]:
+        for layer_id in [lyr.id() for lyr in self.layers.values()
+                         if lyr is not None]:
             if project.mapLayer(layer_id) is not None:
                 project.removeMapLayer(layer_id)
         self.layers = {}
