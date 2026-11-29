@@ -3,7 +3,7 @@
 [English](#english) | [Deutsch](#deutsch)
 
 <a id="english"></a>
-A QGIS plugin that lists all **pipes/cables and network points inside protection zones** or any other polygon zones – for example water protection areas, nature reserves or railway protection strips. Lines are clipped at the zone boundary, so the plugin gives the exact length inside each zone, the share of the total length and the number of points per zone. The geometry is calculated in pure Python – no Shapely, GEOS calls or other extra libraries are needed, so the core logic runs and can be tested without QGIS.
+**Schutzzonen-Check** is a QGIS plugin (Python / PyQGIS), published in the [official QGIS Plugin Repository](https://plugins.qgis.org/plugins/schutzzonen_check/), that lists all **pipes/cables and network points inside protection zones** or any other polygon zones – for example water protection areas, nature reserves or railway protection strips. Lines are clipped at the zone boundary, so the plugin gives the exact length inside each zone, the share of the total length and the number of points per zone. The geometry is calculated in pure Python – no Shapely, GEOS calls or other extra libraries are needed, so the core logic runs and can be tested without QGIS.
 
 ![Test result preview](images/00_testergebnis_vorschau.png)
 
@@ -38,6 +38,9 @@ Total: **14 hits** (8 line hits, 6 point hits); 6 of 7 lines and 5 of 7 points l
 
 ## Installation
 
+**From the QGIS Plugin Repository (recommended):** QGIS → **Plugins → Manage and Install Plugins → All** → search for **Schutzzonen-Check** → **Install Plugin**
+
+**From ZIP:**
 1. Download `schutzzonen_check.zip` (or zip the folder `schutzzonen_check/`).
 2. QGIS → *Plugins → Manage and Install Plugins → Install from ZIP*.
 3. Start via *Vector → Protection Zone Check* or the toolbar button.
@@ -76,7 +79,7 @@ MIT – see [LICENSE](LICENSE).
 <a id="deutsch"></a>
 # Deutsch
 
-Ein QGIS-Plugin, das alle **Leitungen und Netzpunkte innerhalb von Schutzzonen** oder anderen Polygon-Zonen auflistet – zum Beispiel Wasserschutzgebiete, Naturschutzgebiete oder Bahn-Schutzstreifen. Linien werden an der Zonengrenze geschnitten. So liefert das Plugin die genaue Länge in jeder Zone, den Anteil an der Gesamtlänge und die Anzahl der Punkte je Zone. Die Geometrie wird in reinem Python berechnet – ohne Shapely, GEOS-Aufrufe oder andere zusätzliche Bibliotheken, daher läuft und testet sich die Kernlogik auch ohne QGIS.
+**Schutzzonen-Check** ist ein QGIS-Plugin (Python / PyQGIS), veröffentlicht im [offiziellen QGIS-Plugin-Repository](https://plugins.qgis.org/plugins/schutzzonen_check/), das alle **Leitungen und Netzpunkte innerhalb von Schutzzonen** oder anderen Polygon-Zonen auflistet – zum Beispiel Wasserschutzgebiete, Naturschutzgebiete oder Bahn-Schutzstreifen. Linien werden an der Zonengrenze geschnitten. So liefert das Plugin die genaue Länge in jeder Zone, den Anteil an der Gesamtlänge und die Anzahl der Punkte je Zone. Die Geometrie wird in reinem Python berechnet – ohne Shapely, GEOS-Aufrufe oder andere zusätzliche Bibliotheken, daher läuft und testet sich die Kernlogik auch ohne QGIS.
 
 ![Vorschau Testergebnis](images/00_testergebnis_vorschau.png)
 
@@ -111,6 +114,9 @@ Gesamt: **14 Treffer** (8 Linien-Treffer, 6 Punkt-Treffer); 6 von 7 Leitungen un
 
 ## Installation
 
+**Aus dem QGIS-Plugin-Repository (empfohlen):** QGIS → **Erweiterungen → Erweiterungen verwalten und installieren → Alle** → nach **Schutzzonen-Check** suchen → **Erweiterung installieren**
+
+**Aus ZIP:**
 1. `schutzzonen_check.zip` herunterladen (oder den Ordner `schutzzonen_check/` zippen).
 2. QGIS → *Erweiterungen → Erweiterungen verwalten und installieren → Aus ZIP installieren*.
 3. Start über *Vektor → Schutzzonen-Check* oder den Knopf in der Werkzeugleiste.
